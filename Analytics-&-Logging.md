@@ -2,7 +2,7 @@
 
 ### Summary of Implementation
 
-We implemented Google Analytics 4 on both the frontend and backend of our application. On the frontend, we used the `react-ga4` library to track user behavior including login, page views, and interactions with sensitive images. On the backend, we used the Measurement Protocol to manually post events such as OCR completion, Gemini classification, and sensitive image tagging. All events include metadata like the type of content, action timestamp, and user engagement level.
+I implemented Google Analytics 4 on both the frontend and backend of our application. On the frontend, I used the `react-ga4` library to track user behavior including login, page views, and interactions with sensitive images. On the backend, I used the Measurement Protocol to manually post events such as OCR completion, Gemini classification, and sensitive image tagging. All events include metadata like the type of content, action timestamp, and user engagement level.
 
 <img width="1710" alt="Screenshot 2025-04-30 at 6 31 34 PM" src="https://github.com/user-attachments/assets/f2085f52-3f22-4fe1-b520-46a7c839b6f9" />
 
@@ -72,7 +72,7 @@ This metric tracks how many times users interacted with classification results a
 
 ### Summary of Implementation
 
-We configured Google Cloud Logging using the `@google-cloud/logging` package on the backend. Each backend event (Vision OCR, Gemini API call, Image Tagging) is logged with a custom entry containing metadata (timestamp, image URL, result type, etc.). On the frontend, we send logs via HTTP POST to a backend logging endpoint for critical interactions.
+I configured Google Cloud Logging using the `@google-cloud/logging` package on the backend. Each backend event (Vision OCR, Gemini API call, Image Tagging) is logged with a custom entry containing metadata (timestamp, image URL, result type, etc.). On the frontend, I send logs via HTTP POST to a backend logging endpoint for critical interactions.
 
 <img width="1710" alt="Screenshot 2025-04-30 at 6 32 58 PM" src="https://github.com/user-attachments/assets/322a2491-578a-4027-b4ec-aaff09b8863d" />
 
